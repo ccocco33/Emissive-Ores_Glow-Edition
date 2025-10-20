@@ -16,7 +16,7 @@ No shaders required. Fully compatible with Fabric + Sodium + Continuity setups.
     - Gold → Yellow
     - Iron → Silver
     - Copper → Orange
-    - Coal → Black glow (subtle)
+    - Coal → White border & Black
     - Quartz / Ancient Debris → Warm amber tones
 - Works **without OptiFine**, using **Continuity’s emissive texture support**
 - Ultra lightweight (less than 1 MB total)
@@ -61,7 +61,7 @@ Each ore glows in its identity color — vivid, atmospheric, and minimal.
 ---
 
 ## 📚 License & Credits
-- Created by **[Your Name or Team]**
+- Created by **[ccocco]**
 - Licensed under **CC BY-NC-SA 4.0** (non-commercial sharing with credit)
 - No Mojang assets included. All emissive masks are custom-generated.
 

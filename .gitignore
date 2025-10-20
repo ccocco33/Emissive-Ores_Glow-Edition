@@ -1,0 +1,38 @@
+# ============================================
+# Minecraft Resource Pack / Mod Project
+# ============================================
+
+# 🧱 Game Resource / Build files
+*.zip
+*.jar
+*.tmp
+*.bak
+*.log
+*.class
+
+# 📦 IDE settings
+.idea/
+*.iml
+.vscode/
+.gradle/
+out/
+build/
+
+# 💻 OS-specific junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 🧰 Python / Java temp (if scripting)
+__pycache__/
+*.pyc
+
+# ⚙️ Git config exceptions
+!.gitignore
+!.gitattributes
+
+# 🗃️ Optional: ignore image editors' temp files
+*.aseprite~
+*.kra~
+*.xcf~
+*.psd~
