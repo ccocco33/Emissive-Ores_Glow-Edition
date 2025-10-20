@@ -18,9 +18,12 @@ No shaders required. Fully compatible with Fabric + Sodium + Continuity setups.
     - Copper → Orange
     - Coal → White border & Black
     - Quartz / Ancient Debris → Warm amber tones
+- **Outer blocks preserve the natural stone or deepslate texture**,  
+  while the **inner core emits each ore’s distinct glow color**, creating a realistic layered appearance.
 - Works **without OptiFine**, using **Continuity’s emissive texture support**
 - Ultra lightweight (less than 1 MB total)
 - No default assets redistributed — fully safe to share
+
 
 ---
 
@@ -33,8 +36,7 @@ No shaders required. Fully compatible with Fabric + Sodium + Continuity setups.
 | **Vanilla / Bedrock** | ❌ | Not supported |
 
 **Minecraft Versions Supported:**
-> 1.20.1 → 1.21.4  
-(pack formats 15, 22, 32, 34, 46)
+> 1.20.1 → 1.21.4
 
 ---
 
@@ -55,7 +57,14 @@ No shaders required. Fully compatible with Fabric + Sodium + Continuity setups.
 ---
 
 ## 🖼️ Preview
-*(insert the thumbnail image here once uploaded)*  
+![Preview](./preview/5.png)
+![Preview](./preview/1.png)
+![Preview](./preview/2.png)
+![Preview](./preview/3.png)
+![Preview](./preview/4.png)
+
+
+
 Each ore glows in its identity color — vivid, atmospheric, and minimal.
 
 ---
